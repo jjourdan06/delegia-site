@@ -44,7 +44,7 @@ commerciale. Les champs <span class="a-completer">[À COMPLÉTER]</span> ne sont
 <p>Le responsable du traitement des données du compte Délégia est
 <span class="a-completer">[À COMPLÉTER : raison sociale]</span>,
 <span class="a-completer">[À COMPLÉTER : adresse]</span>,
-contact <span class="a-completer">[À COMPLÉTER : e-mail de contact]</span>.</p>
+contact <a href="mailto:contact@delegia-pro.fr">contact@delegia-pro.fr</a>.</p>
 <p>Délégué à la protection des données (si désigné) :
 <span class="a-completer">[À COMPLÉTER : nom et contact, ou mention d’absence]</span>.</p>
 <p>Pour les données des clients de l’artisan saisies ou reliées dans Délégia (demandes,
@@ -65,7 +65,10 @@ messages nécessaires aux demandes clients, envois validés, événements d’ag
 l’autorisation accordée. La connexion se fait par autorisation officielle (OAuth) ;
 aucun mot de passe de boîte e-mail n’est stocké, et la déconnexion est possible à tout moment.</li>
 <li><strong>Abonnement :</strong> formule, dates d’essai et de période, factures d’abonnement.
-Les données de carte sont traitées par le prestataire de paiement, pas stockées par Délégia
+Pendant le pilote, aucun prélèvement n’est effectué et aucune donnée de carte n’est demandée.
+Le paiement Stripe est en préparation, hors promesse pilote, et ne sera activé qu’après
+l’accord explicite de l’utilisateur ; les données de carte seraient alors traitées par le
+prestataire de paiement, pas stockées par Délégia
 <span class="a-completer">[À COMPLÉTER : prestataire]</span>.</li>
 <li><strong>Technique :</strong> journaux d’actions du compte, historique des automatisations,
 abonnement aux notifications du téléphone si l’utilisateur les active.</li>
@@ -77,8 +80,9 @@ abonnement aux notifications du téléphone si l’utilisateur les active.</li>
 photos, dépenses, export comptable, bilan — exécution du contrat.</li>
 <li>Envoyer uniquement ce que l’utilisateur valide en 1 clic, ou ce qu’il a explicitement
 réglé en envoi automatique — exécution du contrat et réglages de l’utilisateur.</li>
-<li>Facturer l’abonnement après le mois gratuit et envoyer l’e-mail de rappel 3 jours avant
-la fin de l’essai — exécution du contrat et obligations comptables.</li>
+<li>Le cas échéant, après accord explicite de l’utilisateur, facturer l’abonnement et
+envoyer l’e-mail de rappel avant la fin de l’essai — exécution du contrat et obligations
+comptables. Aucun prélèvement pendant le pilote.</li>
 <li>Sécurité du compte, prévention des abus, assistance — intérêt légitime
 <span class="a-completer">[À COMPLÉTER après relecture]</span>.</li>
 <li>Obligations légales, notamment facturation électronique via une plateforme agréée
@@ -90,13 +94,20 @@ commerciale, ferait l’objet d’une information et, lorsque requis, d’un con
 <section class="card" id="destinataires"><h2>4. Destinataires et services tiers</h2>
 <p>Selon les fonctions activées par l’utilisateur, des données peuvent transiter par :</p>
 <ul>
-<li>le fournisseur de boîte e-mail et d’agenda relié (Google ou Microsoft) ;</li>
-<li>la plateforme agréée de facturation électronique
-<span class="a-completer">[À COMPLÉTER : plateforme et rôle exact]</span> ;</li>
-<li>le prestataire de paiement de l’abonnement
+<li>le fournisseur de boîte e-mail et d’agenda relié (Google ; Microsoft Outlook en
+préparation, hors promesse pilote) ;</li>
+<li>la plateforme agréée de facturation électronique SuperPDP, en production en
+préparation et hors promesse pilote (bac à sable / simulation pendant le pilote)
+<span class="a-completer">[À COMPLÉTER : rôle exact]</span> ;</li>
+<li>le prestataire de paiement de l’abonnement (Stripe en préparation, hors promesse
+pilote, aucun prélèvement pendant le pilote)
 <span class="a-completer">[À COMPLÉTER]</span> ;</li>
+<li>Google Places pour les fournisseurs réels à proximité, en préparation et hors
+promesse pilote (annuaire de démonstration étiqueté pendant le pilote) ;</li>
 <li>l’hébergeur du service <span class="a-completer">[À COMPLÉTER : hébergeur et lieu]</span> ;</li>
-<li>le service d’assistance par intelligence artificielle, uniquement s’il est activé
+<li>le service d’assistance par intelligence artificielle externe (IA externe),
+en préparation et
+hors promesse pilote, uniquement s’il est activé après information de l’utilisateur
 <span class="a-completer">[À COMPLÉTER : fournisseur, données transmises, lieu]</span>.</li>
 </ul>
 <p>Les transferts éventuels hors Union européenne et leurs garanties sont
@@ -121,7 +132,7 @@ rectification, d’effacement, de limitation, d’opposition et de portabilité,
 conditions prévues par la réglementation. L’utilisateur peut déjà corriger ses informations
 dans « Mon compte », supprimer une photo de chantier ou une dépense, et déconnecter sa boîte
 e-mail depuis l’application.</p>
-<p>Pour exercer un droit : <span class="a-completer">[À COMPLÉTER : e-mail de contact]</span>.
+<p>Pour exercer un droit : <a href="mailto:contact@delegia-pro.fr">contact@delegia-pro.fr</a>.
 Réponse sous un mois en principe. Réclamation possible auprès de la CNIL
 (Commission nationale de l’informatique et des libertés).</p>
 <p>Les clients d’un artisan doivent s’adresser en priorité à cet artisan, responsable de
@@ -153,5 +164,5 @@ dans l’application ou par e-mail <span class="a-completer">[À COMPLÉTER : mo
 
 <div class="actions"><a class="primaire" href="/">Retour à Délégia</a>
 <a class="secondaire" href="/cgu">Conditions d’utilisation</a><a class="secondaire" href="/mentions-legales">Mentions légales</a></div>
-<p class="pied">Délégia · Interface v55 · Brouillon à relire avant lancement commercial</p>
+<p class="pied">Délégia · Interface v65 · Brouillon à relire avant lancement commercial</p>
 </main></body></html>
