@@ -15,7 +15,7 @@ h1{font-size:clamp(36px,7vw,62px);line-height:1.03;margin:54px 0 16px}h1 span{co
 .card h3{margin:0 0 8px;font-size:20px}.card p{color:#cfe2f7;line-height:1.5;margin:0}.icon{font-size:34px;margin-bottom:12px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:36px 0;text-align:center}
 .num{font-size:42px;font-weight:900;color:#ff8a1e}.lab{color:#cfe2f7}
-.price{border:2px solid #ff7a00}.amount{font-size:46px;font-weight:900}.card ul{color:#cfe2f7;line-height:1.55;padding-left:20px;margin:16px 0 0}.card ul li{margin-bottom:12px;white-space:nowrap}
+.price{border:2px solid #ff7a00}.amount{font-size:46px;font-weight:900}.card ul{color:#cfe2f7;line-height:1.55;padding-left:20px;margin:16px 0 0}.card ul li{margin-bottom:12px;white-space:normal}
 form{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}input{flex:1;min-width:240px;padding:16px;border-radius:16px;border:1px solid rgba(255,255,255,.3);background:#0a2f5c;color:#fff;font-size:16px}
 .note{color:#8fb2d8;font-size:14px;line-height:1.5}.ok{display:none;background:#159947;border-radius:16px;padding:16px;font-weight:800;margin-top:16px}
 .topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.account-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-left:auto}.account-actions a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;padding:12px 20px;font-weight:900}.account-actions .login{background:#ff7a00;color:#fff}.account-actions .signup{border:1px solid rgba(255,255,255,.45);color:#fff}@media(max-width:640px){.topbar{align-items:flex-start}.account-actions{margin-left:0;width:100%}.account-actions a{flex:1}}
@@ -24,25 +24,25 @@ footer{margin-top:54px;color:#8fb2d8;font-size:14px;border-top:1px solid rgba(25
 <header class="topbar"><div class="logo"><div class="mark">D</div><div><div class="word">Délég<span>ia</span></div><div class="slogan">VOTRE BRAS DROIT ADMINISTRATIF</div></div></div><nav class="account-actions" aria-label="Accès au compte"><a class="signup" href="https://app.delegia-pro.fr/#inscription">Créer un compte</a><a class="login" href="https://app.delegia-pro.fr/#connexion">Connexion</a></nav></header>
 <h1>Vous passez vos soirées sur la <span>paperasse ?</span></h1>
 <p class="lead">Délégia relance vos devis, suit vos impayés, répond à vos clients et prépare vos avis Google. Vous, vous validez en un clic. Et vous rentrez chez vous l’esprit libre.</p>
-<div class="cta"><button class="btn" onclick="document.getElementById('inscription').scrollIntoView({behavior:'smooth'})">Essayer gratuitement 1 mois</button><button class="btn ghost" onclick="document.getElementById('fonctionnement').scrollIntoView({behavior:'smooth'})">Voir comment ça marche</button></div>
-<div class="stats"><div class="card"><div class="num">5 min</div><div class="lab">par jour sur Délégia, le reste est automatisé</div></div>
-<div class="card"><div class="num">0</div><div class="lab">demande client laissée sans réponse</div></div>
+<div class="cta"><button class="btn" onclick="document.getElementById('inscription').scrollIntoView({behavior:'smooth'})">Rejoindre la liste d’attente</button><button class="btn ghost" onclick="document.getElementById('fonctionnement').scrollIntoView({behavior:'smooth'})">Voir comment ça marche</button></div>
+<div class="stats"><div class="card"><div class="num">Quelques minutes</div><div class="lab">par jour pour valider, le reste est préparé pour vous</div></div>
+<div class="card"><div class="num">0</div><div class="lab">demande oubliée : tout est préparé, vous validez</div></div>
 <div class="card"><div class="num">1 clic</div><div class="lab">pour valider chaque message préparé</div></div></div>
 <h2 id="fonctionnement" style="font-size:34px">Comment ça marche</h2>
 <div class="grid">
 <div class="card"><div class="icon">✉️</div><h3>Demandes clients</h3><p>Chaque demande reçoit une réponse préparée dans vos mots. Vous relisez, vous validez, c’est envoyé.</p></div>
-<div class="card"><div class="icon">▤</div><h3>Relances devis</h3><p>Vos devis sont relancés au bon moment, sans que vous ayez à y penser. L’IA ne chiffre jamais vos prix.</p></div>
-<div class="card"><div class="icon">€</div><h3>Impayés</h3><p>Relances polies et fermes, programmées selon le retard. Vous suivez tout depuis votre téléphone.</p></div>
-<div class="card"><div class="icon">⭐</div><h3>Avis Google</h3><p>Après chaque chantier, Délégia demande un avis à votre client. Votre réputation grandit toute seule.</p></div>
+<div class="card"><div class="icon">▤</div><h3>Relances devis</h3><p>Vos relances de devis sont préparées au bon moment, vous les validez en 1 clic. Mode automatique en option, si vous l’activez. L’IA ne chiffre jamais vos prix.</p></div>
+<div class="card"><div class="icon">€</div><h3>Impayés</h3><p>Relances polies et fermes préparées selon le retard, validées en 1 clic. Vous suivez tout depuis votre téléphone.</p></div>
+<div class="card"><div class="icon">⭐</div><h3>Avis Google</h3><p>Après chaque chantier, Délégia prépare la demande d’avis à votre client. Vous validez, elle part.</p></div>
 <div class="card"><div class="icon">🎙️</div><h3>À la voix</h3><p>« Relance les devis après 5 jours. » Changez vos réglages en parlant, depuis le chantier.</p></div>
 <div class="card"><div class="icon">✓</div><h3>Vous gardez le contrôle</h3><p>Rien de sensible ne part sans votre validation. Toujours.</p></div>
 </div>
 <h2 style="font-size:34px">Tarif simple</h2>
 <div class="grid">
-<div class="card"><h3>Essentiel</h3><div class="amount">29,99 €<span style="font-size:16px;color:#cfe2f7"> HT / mois</span></div><ul><li>Réponses clients préparées</li><li>Relances devis automatiques</li><li>Validation en 1 clic</li><li>Aucune demande sans réponse</li><li>Agenda relié et rappels clients</li><li>Modèles de messages personnalisés</li><li>Clients et historique des échanges</li><li>Bilan mensuel d'activité</li><li>5 minutes par jour</li></ul></div>
-<div class="card price"><h3>Pro</h3><div class="amount">49,99 €<span style="font-size:16px;color:#cfe2f7"> HT / mois</span></div><ul><li>Tout Essentiel, sans limite</li><li>Préparateur de devis complet</li><li>Relances impayés automatiques</li><li>Avis Google après chaque chantier</li><li>Commande vocale</li><li>Factures en 1 clic</li><li>Signature électronique</li><li>Photos de chantier par client</li><li>Fournisseurs à proximité</li><li>Export pour votre comptable</li><li>Notifications en temps réel</li></ul></div>
+<div class="card"><h3>Essentiel</h3><div class="amount">29,99 €<span style="font-size:16px;color:#cfe2f7"> HT / mois</span></div><ul><li>Réponses clients préparées</li><li>Relances devis préparées, validées en 1 clic</li><li>Validation en 1 clic</li><li>Aucune demande oubliée</li><li>Planning des rendez-vous et rappels clients</li><li>Modèles de messages personnalisés</li><li>Clients et historique des échanges</li><li>Bilan mensuel d'activité</li><li>Quelques minutes par jour pour valider</li></ul></div>
+<div class="card price"><h3>Pro</h3><div class="amount">49,99 €<span style="font-size:16px;color:#cfe2f7"> HT / mois</span></div><ul><li>Tout Essentiel, sans limite</li><li>Préparateur de devis complet</li><li>Relances impayés préparées, validées en 1 clic</li><li>Demande d’avis Google préparée après chaque chantier</li><li>Commande vocale</li><li>Factures préparées en 1 clic</li><li>Signature électronique (bientôt)</li><li>Photos de chantier par client</li><li>Alertes prix sur vos factures fournisseurs</li><li>Export pour votre comptable</li><li>Alertes dans l’application</li></ul></div>
 </div>
-<p class="note">Premier mois gratuit, sans engagement.</p>
+<p class="note">Premier mois gratuit avec accès complet à toutes les fonctions, sans engagement. Prix HT, TVA en sus. Ouverture progressive via la liste d’attente ci-dessous.</p>
 <div class="card" id="inscription" style="margin-top:36px"><h3 style="font-size:26px">Rejoindre la liste d’attente</h3>
 <p>Délégia arrive bientôt. Laissez votre e-mail pour être prévenu au lancement et bénéficier du premier mois gratuit.</p>
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeuqw6Da6992whGNhniE4BrkBk4kRTCvQZtYWLyjhdAwoXRxg/viewform?embedded=true" width="100%" height="560" frameborder="0" marginheight="0" marginwidth="0" style="background:#fff;border-radius:16px;margin-top:18px">Chargement…</iframe><p class="note">Vos coordonnées servent uniquement à vous prévenir au lancement de Délégia.</p></div>
